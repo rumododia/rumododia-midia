@@ -435,7 +435,7 @@ const state = {
   date: new Date(today), cat: WEEKDAY_CAT[today.getDay()],
   text:"", author:"", edited:false,
   font:"instrument", bg:"preto", mark:"lima", format:"feed", align:"left",
-  size:160, template:"marcador", showDate:true, dateStyle:"a", handle:"@rumododia", caption:"",
+  size:160, escala:1, template:"marcador", showDate:true, dateStyle:"a", handle:"@rumododia", caption:"",
   weights:{fe:2, motivacao:2, conquista:2, trabalho:2, familia:1, amor:1, filosofia:1, gratidao:1, confianca:1, inspiracao:1},
   alternate:true
 };
@@ -580,9 +580,10 @@ function drawBloco(S, A, bg, mk, W, H){
   const cl = v => Math.max(0, Math.min(1, v));
   const paras = parseRich(S.text||" ");
   const words = []; paras.forEach((p,pi)=>{ p.forEach(w=>words.push({t:w.segs.map(s=>s.t).join(""), it:w.segs.some(s=>s.hl), br:false})); if(words.length) words[words.length-1].br = pi<paras.length-1; });
-  const maxW = W*0.78;
+  const E = S.escala||1;
+  const maxW = W*0.78*Math.min(1, E+0.25);
   const measure = (w, size)=>{ blocoFont(size, w.it); return mw(w.t); };
-  let fs0 = W*0.12, lines, total;
+  let fs0 = W*0.12*E, lines, total;
   for(let iter=0; iter<30; iter++){
     lines=[]; let cur=[], cw=0;
     blocoFont(fs0,false); const sp = mw(" ");
@@ -596,14 +597,14 @@ function drawBloco(S, A, bg, mk, W, H){
     lines = lines.map(ln=>{
       blocoFont(fs0,false); const sp2=mw(" ");
       const w0 = ln.reduce((a,w,i)=>a+measure(w,fs0)+(i?sp2:0),0);
-      const s = Math.max(0.8, Math.min(1.5, maxW/w0));
+      const s = Math.max(0.8, Math.min(E<1 ? 1.1 : 1.5, maxW/w0));
       return {words:ln, fs: fs0*s};
     });
     total = lines.reduce((a,l)=>a+l.fs*0.92,0);
     if(total <= H*0.56) break;
     fs0 *= 0.93;
   }
-  const dateFs = Math.round(W*0.06);
+  const dateFs = Math.round(W*0.06*Math.min(1, E+0.25));
   const hasDate = S.showDate;
   const author = (S.author||"").trim(), handle=(S.handle||"").trim();
   let blockH = total + (hasDate? dateFs*1.6 : 0) + (author? W*0.06:0) + W*0.05;
@@ -664,7 +665,7 @@ function draw(P, anim){
   const availH = Math.min(H*0.52, W*0.78);
   const LH = 1.1;
   const paras = parseRich(S.text||" ");
-  let fs = S.size, lines;
+  let fs = Math.round(S.size*(S.escala||1)), lines;
   for(; fs>=34; fs-=2){
     lines = layout(paras, f, fs, maxW);
     if(lines.every(l=>l.width<=maxW) && lines.length*fs*LH <= availH) break;
