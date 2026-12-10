@@ -1081,9 +1081,12 @@
     "modelo": "bloco-preto",
     "arquivo": "2026-12/2026-12-10-manha-post.jpg",
     "legenda": "10 de dezembro, quinta-feira\n\nOlha pra trás: você está longe de onde começou.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #conquista",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-10-manha-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "17980089603156572",
+    "story_publicado": true,
+    "story_media_id": "18102950294460899"
   },
   {
     "data": "2026-12-10",
