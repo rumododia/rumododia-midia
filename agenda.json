@@ -1096,9 +1096,12 @@
     "modelo": "marcador-preto",
     "arquivo": "2026-12/2026-12-10-tarde-post.jpg",
     "legenda": "10 de dezembro, quinta-feira\n\nNão peça só um ano bom. Peça um ano com sentido.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #proposito",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-10-tarde-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "18087790361725626",
+    "story_publicado": true,
+    "story_media_id": "17893123203478516"
   },
   {
     "data": "2026-12-10",
