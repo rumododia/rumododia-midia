@@ -1189,9 +1189,11 @@
     "modelo": "marcador-branco",
     "arquivo": "2026-12/2026-12-12-tarde-post.jpg",
     "legenda": "12 de dezembro, sábado\n\nNão foi o ano que eu planejei. Foi o ano que me formou.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #conquista",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-12-tarde-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "18127062397938249",
+    "media_id_duplicado": "18083292350722826"
   },
   {
     "data": "2026-12-12",
@@ -1203,9 +1205,12 @@
     "capa": "2026-12/2026-12-12-noite-reels-capa.jpg",
     "thumb_offset_ms": 5279,
     "legenda": "12 de dezembro, sábado\n\nPerdoar alguém da família é dar a si mesmo a paz que você merece.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #perdao",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-12-noite-reels-capa.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "18225961855343809",
+    "story_publicado": true,
+    "story_media_id": "18076603088783498"
   },
   {
     "data": "2026-12-13",
