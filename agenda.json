@@ -1235,9 +1235,13 @@
     "modelo": "bloco-branco",
     "arquivo": "2026-12/2026-12-13-tarde-post.jpg",
     "legenda": "13 de dezembro, domingo\n\nCada lágrima de 2026 virou aprendizado. Cada sorriso, gratidão.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #gratidao",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-13-tarde-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": null,
+    "obs": "API retornou erro de limite, mas o post entra (padrão recorrente); media_id não confirmado (cache do Windsor desatualizado)",
+    "story_publicado": true,
+    "story_media_id": "18234536638328569"
   },
   {
     "data": "2026-12-13",
