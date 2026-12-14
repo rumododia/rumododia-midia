@@ -1283,9 +1283,12 @@
     "modelo": "marcador-preto",
     "arquivo": "2026-12/2026-12-14-tarde-post.jpg",
     "legenda": "14 de dezembro, segunda-feira\n\nQuem ficou do seu lado esse ano merece um abraço e um obrigado.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #amor",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-14-tarde-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "18102780866411972",
+    "story_publicado": true,
+    "story_media_id": "18275527156306072"
   },
   {
     "data": "2026-12-14",
