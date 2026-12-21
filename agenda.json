@@ -1588,9 +1588,12 @@
     "modelo": "marcador-preto",
     "arquivo": "2026-12/2026-12-21-manha-post.jpg",
     "legenda": "21 de dezembro, segunda-feira\n\nPra hoje: Senhor, que não falte paz na nossa ceia nem amor entre quem senta à mesa.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #fe",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-21-manha-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "17960492031274683",
+    "story_publicado": true,
+    "story_media_id": "18114211567923863"
   },
   {
     "data": "2026-12-21",
