@@ -1743,9 +1743,11 @@
     "modelo": "marcador-branco",
     "arquivo": "2026-12/2026-12-24-tarde-post.jpg",
     "legenda": "24 de dezembro, quinta-feira\n\nHoje à noite, olha pra quem está na mesa e agradece: são eles o seu presente.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #familia",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-24-tarde-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "18097201436207438",
+    "story_publicado": true
   },
   {
     "data": "2026-12-24",
