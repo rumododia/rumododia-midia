@@ -2046,9 +2046,12 @@
     "modelo": "marcador-branco",
     "arquivo": "2026-12/2026-12-31-manha-post.jpg",
     "legenda": "31 de dezembro, quinta-feira\n\nPra hoje: Senhor, obrigado por 2026. Eu entrego 2027 nas Tuas mãos.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #gratidao",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-31-manha-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "18034981871866132",
+    "story_publicado": true,
+    "story_media_id": "18091972235335495"
   },
   {
     "data": "2026-12-31",
