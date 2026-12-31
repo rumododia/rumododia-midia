@@ -2086,6 +2086,19 @@
   },
   {
     "data": "2026-12-31",
+    "turno": "extra2",
+    "tipo": "post",
+    "tema": "agradecimento",
+    "modelo": "bloco-branco",
+    "arquivo": "2026-12/2026-12-31-extra2-post.jpg",
+    "legenda": "31 de dezembro, quinta-feira\n\nAprender a escutar e a respeitar é uma das formas mais valiosas de saber a importância do próximo.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #gratidao",
+    "publicado": false,
+    "story": "2026-12/2026-12-31-extra2-story.jpg",
+    "escala": 0.55,
+    "pedido_dono": true
+  },
+  {
+    "data": "2026-12-31",
     "turno": "noite",
     "tipo": "reels",
     "tema": "inspiracao",
