@@ -2076,10 +2076,13 @@
     "modelo": "bloco-branco",
     "arquivo": "2026-12/2026-12-31-extra-post.jpg",
     "legenda": "31 de dezembro, quinta-feira\n\nGratidão a Deus por mais um ano. Respeite, escute e lembre: ninguém cresce sozinho.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #gratidao",
-    "publicado": false,
+    "publicado": true,
     "story": "2026-12/2026-12-31-extra-story.jpg",
     "escala": 0.55,
-    "pedido_dono": true
+    "pedido_dono": true,
+    "media_id": "18138231595706714",
+    "story_publicado": true,
+    "story_media_id": "17963496018322527"
   },
   {
     "data": "2026-12-31",
