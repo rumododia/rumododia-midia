@@ -2125,9 +2125,12 @@
     "modelo": "marcador-preto",
     "arquivo": "2027-01/2027-01-01-manha-post.jpg",
     "legenda": "1 de janeiro, sexta-feira\n\nPra hoje: Senhor, entrego nas Tuas mãos cada dia desse ano que está começando.\n\nSe isso é pra você, comenta Amém 🙏 e marca quem precisa ler isso hoje.\n\nSiga @rumododia\n\n#rumododia #frasedodia #reflexao #fe",
-    "publicado": false,
+    "publicado": true,
     "story": "2027-01/2027-01-01-manha-story.jpg",
-    "escala": 0.55
+    "escala": 0.55,
+    "media_id": "18046724018897477",
+    "story_publicado": true,
+    "story_media_id": "18110429030345657"
   },
   {
     "data": "2027-01-01",
